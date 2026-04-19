@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>New document</title>
+</head>
+<body>
+    <script>
+        document.body.style.backgroundColor = "whitesmoke";
+        document.body.style.display = "flex";
+        document.body.style.alignItems = "center";
+        document.body.style.justifyContent = "center";
+        document.body.style.height = "100vh";
+        document.body.style.margin = "0";
+
+        var mainContainer = document.createElement("div");
+        mainContainer.style.display = "flex";
+        mainContainer.style.alignItems = "center";
+        mainContainer.style.gap = "40px";
+        document.body.appendChild(mainContainer);
+
+        var phone = document.createElement("div");
+        phone.style.width = "260px";
+        phone.style.height = "500px";
+        phone.style.backgroundColor = "white";
+        phone.style.borderRadius = "30px";
+        phone.style.border = "8px solid white";
+        phone.style.overflow = "hidden";
+        mainContainer.appendChild(phone);
+
+        var head = document.createElement("div");
+        head.style.backgroundColor = "purple";
+        head.style.padding = "15px";
+        head.style.color = "white";
+        head.innerHTML = "<b>Samuel Green</b><br><small>Online</small>";
+        phone.appendChild(head);
+
+        var chat = document.createElement("div");
+        chat.style.padding = "10px";
+        chat.style.fontSize = "12px";
+        chat.innerHTML = `
+            <div style="background: lightgray; padding: 8px; margin-bottom: 5px; border-radius: 10px; width: 70%;">That sounds great!</div>
+            <div style="background: lightgray; padding: 8px; margin-bottom: 5px; border-radius: 10px; width: 70%;">Can you send photos?</div>
+            <div style="text-align: right; margin-top: 15px;">
+                <span style="border: 1px solid gray; padding: 8px; border-radius: 10px;">Sure, no problem!</span>
+            </div>
+            <div style="background: darkviolet; color: white; padding: 12px; margin-top: 20px; border-radius: 15px; display: flex; justify-content: space-between;">
+                <span>30 minute walk</span> <b>$29</b>
+            </div>
+        `;
+        phone.appendChild(chat);
+
+        var textSection = document.createElement("div");
+        textSection.style.width = "350px";
+        mainContainer.appendChild(textSection);
+
+        var mainTitle = document.createElement("h1");
+        mainTitle.innerText = "Simple booking";
+        mainTitle.style.color = "indigo"; 
+        mainTitle.style.fontSize = "40px";
+        textSection.appendChild(mainTitle);
+
+        var info = document.createElement("p");
+        info.innerText = "Stay in touch with our dog walkers through the chat interface. It is very simple!";
+        info.style.color = "gray";
+        info.style.lineHeight = "1.6";
+        textSection.appendChild(info);
+
+    </script>
+</body>
+</html>
